@@ -9,5 +9,5 @@ for c in cadena:
     if d[c] == 1:
         print("El primer caracter unico es:", c)
         break
-else:
-    print(None)
+    else:
+        print(None)
